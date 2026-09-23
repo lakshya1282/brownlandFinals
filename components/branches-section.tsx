@@ -66,10 +66,9 @@ const branches = [
   {
     id: 9,
     name: "Bilaspur",
-    address: "Bilaspur, Chhattisgarh",
-    mapUrl: "",
-    coords: { lat: 21.2456, lng: 81.6198 },
-    openingSoon: true,
+    address: "Ground floor, TM Plaza, Vyapar Vihar Rd, beside Jana Small Finance Bank, Bilaspur, Vypar Vihar, Chhattisgarh 495001",
+    mapUrl: "https://www.google.co.in/maps/place/Brownland+Coffee/@22.0676093,82.1453755,17z/data=!3m1!4b1!4m6!3m5!1s0x3a280bd39fb029e3:0xd7a5f46b2161f22c!8m2!3d22.0676043!4d82.1479558!16s%2Fg%2F11ntfnxb99?entry=ttu&g_ep=EgoyMDI2MDkyMC4wIKXMDSoASAFQAw%3D%3D",
+    coords: { lat: 22.0676043, lng: 82.1479558 },
   },
   {
     id: 10,
@@ -82,10 +81,9 @@ const branches = [
   {
     id: 11,
     name: "Magneto Mall",
-    address: "Magneto The Mall, Labhandih, Raipur, Chhattisgarh",
-    mapUrl: "",
-    coords: { lat: 21.2418, lng: 81.6781 },
-    openingSoon: true,
+    address: "2nd Floor, Great Eastern Rd, beside PVR, Magneto Mall, Jivan Vihar, Raipur, Chhattisgarh 492001",
+    mapUrl: "https://www.google.co.in/maps/place/Brownland+Coffee/@21.2410525,81.6816533,17z/data=!4m10!1m2!2m1!1smagneto+mall+brownland!3m6!1s0x3a28ddb213bf3b55:0xceb3355a30c6c0eb!8m2!3d21.2412782!4d81.6842066!15sChZtYWduZXRvIG1hbGwgYnJvd25sYW5kkgELY29mZmVlX3Nob3DgAQA!16s%2Fg%2F11nvmpbxv3?entry=ttu&g_ep=EgoyMDI2MDkyMC4wIKXMDSoASAFQAw%3D%3D",
+    coords: { lat: 21.2412782, lng: 81.6842066 },
   },
 ]
 
