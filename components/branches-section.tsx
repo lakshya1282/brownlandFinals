@@ -71,19 +71,19 @@ const branches = [
     coords: { lat: 22.0676043, lng: 82.1479558 },
   },
   {
+    id: 11,
+    name: "Magneto Mall",
+    address: "2nd Floor, Great Eastern Rd, beside PVR, Magneto Mall, Jivan Vihar, Raipur, Chhattisgarh 492001",
+    mapUrl: "https://www.google.co.in/maps/place/Brownland+Coffee/@21.2410525,81.6816533,17z/data=!4m10!1m2!2m1!1smagneto+mall+brownland!3m6!1s0x3a28ddb213bf3b55:0xceb3355a30c6c0eb!8m2!3d21.2412782!4d81.6842066!15sChZtYWduZXRvIG1hbGwgYnJvd25sYW5kkgELY29mZmVlX3Nob3DgAQA!16s%2Fg%2F11nvmpbxv3?entry=ttu&g_ep=EgoyMDI2MDkyMC4wIKXMDSoASAFQAw%3D%3D",
+    coords: { lat: 21.2412782, lng: 81.6842066 },
+  },
+  {
     id: 10,
     name: "Bhilai",
     address: "Bhilai, Chhattisgarh",
     mapUrl: "",
     coords: { lat: 21.1938, lng: 81.3509 },
     openingSoon: true,
-  },
-  {
-    id: 11,
-    name: "Magneto Mall",
-    address: "2nd Floor, Great Eastern Rd, beside PVR, Magneto Mall, Jivan Vihar, Raipur, Chhattisgarh 492001",
-    mapUrl: "https://www.google.co.in/maps/place/Brownland+Coffee/@21.2410525,81.6816533,17z/data=!4m10!1m2!2m1!1smagneto+mall+brownland!3m6!1s0x3a28ddb213bf3b55:0xceb3355a30c6c0eb!8m2!3d21.2412782!4d81.6842066!15sChZtYWduZXRvIG1hbGwgYnJvd25sYW5kkgELY29mZmVlX3Nob3DgAQA!16s%2Fg%2F11nvmpbxv3?entry=ttu&g_ep=EgoyMDI2MDkyMC4wIKXMDSoASAFQAw%3D%3D",
-    coords: { lat: 21.2412782, lng: 81.6842066 },
   },
 ]
 
