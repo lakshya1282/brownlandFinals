@@ -45,13 +45,13 @@ export function Footer() {
                 <span>Find us on Google Maps</span>
               </a>
               <a
-                href="https://www.instagram.com/brownlandcoffee"
+                href="https://www.instagram.com/brownland_coffee_india?stkn=ZDNlZDc0MzIxNw=="
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 text-[#fffaf3]/80 hover:text-[#fffaf3] transition-colors font-['Lato']"
               >
                 <Instagram className="h-5 w-5 text-[#fffaf3]" />
-                <span>@brownlandcoffee</span>
+                <span>@brownland_coffee_india</span>
               </a>
               <a
                 href="tel:+916265470873"

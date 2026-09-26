@@ -46,21 +46,25 @@ export function FranchiseHero() {
           Become a Member of BROWNLAND COFFEE Family with a Low Fixed ₹10,000 Royalty!
         </p>
 
-        <Button
-          size="lg"
-          onClick={scrollToForm}
-          className="font-['Bebas_Neue'] font-bold mt-6 sm:mt-8 bg-[#F6EEE5] text-[#834024] hover:bg-[#834024] hover:text-[#F6EEE5] transition-all duration-300 text-sm sm:text-base md:text-lg px-12 py-7 rounded-none shadow-xl shadow-black/30 uppercase tracking-wider"
-        >
-          Apply for Franchise
-        </Button>
-        <Button
-          size="lg"
-          variant="outline"
-          asChild
-          className="font-['Bebas_Neue'] text-base sm:text-lg px-6 sm:px-8 border-white/30 text-white hover:bg-white/10 bg-transparent w-full sm:w-auto rounded-none tracking-wider"
-        >
-          <a href="tel:+916265470873">Call: +916265470873</a>
-        </Button>
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 mt-6 sm:mt-8">
+          <Button
+            size="lg"
+            onClick={scrollToForm}
+            className="font-['Bebas_Neue'] font-bold bg-[#F6EEE5] text-[#834024] hover:bg-[#834024] hover:text-[#F6EEE5] transition-all duration-300 text-base sm:text-lg md:text-xl px-10 py-7 rounded-none shadow-xl shadow-black/30 uppercase tracking-wider w-full sm:w-auto"
+          >
+            Apply for Franchise
+          </Button>
+          <Button
+            size="lg"
+            variant="outline"
+            asChild
+            className="font-['Bebas_Neue'] font-bold text-base sm:text-lg md:text-xl px-8 py-7 border-white/40 text-white hover:bg-white/20 bg-black/40 backdrop-blur-sm rounded-none tracking-wider w-full sm:w-auto transition-all duration-300 shadow-xl shadow-black/30"
+          >
+            <a href="/Brownland%20Franchise%20enquirey.pdf" target="_blank" rel="noopener noreferrer">
+              Download Factsheet
+            </a>
+          </Button>
+        </div>
       </div>
 
       {/* Scroll Indicator */}

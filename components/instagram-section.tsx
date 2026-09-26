@@ -2,7 +2,7 @@
 
 import { Instagram } from "lucide-react"
 
-const INSTAGRAM_PROFILE = "https://www.instagram.com/brownlandcoffee?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+const INSTAGRAM_PROFILE = "https://www.instagram.com/brownland_coffee_india?stkn=ZDNlZDc0MzIxNw=="
 
 const POSTS = [
     {
@@ -62,7 +62,7 @@ export function InstagramSection() {
                         <div className="flex-1">
                             <div className="flex items-center gap-4 mb-2">
                                 <a href={INSTAGRAM_PROFILE} target="_blank" rel="noopener noreferrer" className="hover:underline">
-                                    <h2 className="text-xl md:text-2xl font-normal text-[#262626]">brownlandcoffee</h2>
+                                    <h2 className="text-xl md:text-2xl font-normal text-[#262626]">brownland_coffee_india</h2>
                                 </a>
                                 <span className="text-blue-500">
                                     {/* Verified icon could go here if needed */}

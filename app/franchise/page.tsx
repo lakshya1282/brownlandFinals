@@ -6,6 +6,7 @@ import { WhyUsSection } from "@/components/why-us-section"
 import { FranchiseForm } from "@/components/franchise-form"
 import { Footer } from "@/components/footer"
 import { AOSProvider } from "@/components/aos-provider"
+import { FranchiseCallPopup } from "@/components/franchise-call-popup"
 
 export default function FranchisePage() {
   return (
@@ -16,6 +17,7 @@ export default function FranchisePage() {
         <WhyUsSection />
         <FranchiseForm />
         <Footer />
+        <FranchiseCallPopup />
       </main>
     </AOSProvider>
   )

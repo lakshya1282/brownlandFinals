@@ -284,7 +284,7 @@ export function FranchiseForm() {
                 </a>
 
                 <a
-                  href="https://instagram.com/brownlandcoffee"
+                  href="https://www.instagram.com/brownland_coffee_india?stkn=ZDNlZDc0MzIxNw=="
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-4 text-[#834024]/70 hover:text-[#834024] transition-colors font-['Lato']"
@@ -296,7 +296,7 @@ export function FranchiseForm() {
                   </div>
                   <div>
                     <p className="text-sm text-[#834024]/60">Instagram</p>
-                    <p className="text-[#834024] font-medium">@brownlandcoffee</p>
+                    <p className="text-[#834024] font-medium">@brownland_coffee_india</p>
                   </div>
                 </a>
 

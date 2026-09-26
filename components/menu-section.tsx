@@ -3,32 +3,10 @@
 export function MenuSection() {
   return (
     <section id="menu" className="pb-16 pt-4 bg-[#F6EEE5]">
-
-      <div className="w-[90%] mx-auto">
+      <div className="w-[90%] max-w-6xl mx-auto shadow-2xl rounded-2xl overflow-hidden">
         <img
-          src="/images/menu/hotcoffee.png"
-          alt="Brownland Coffee Menu"
-          className="w-full h-auto object-cover"
-        />
-      </div>
-      <div className="w-[90%] mx-auto">
-        <img
-          src="/images/menu/shake.png"
-          alt="Brownland Coffee Menu"
-          className="w-full h-auto object-cover"
-        />
-      </div>
-      <div className="w-[90%] mx-auto">
-        <img
-          src="/images/menu/sandwich.png"
-          alt="Brownland Coffee Menu"
-          className="w-full h-auto object-cover"
-        />
-      </div>
-      <div className="w-[90%] mx-auto">
-        <img
-          src="/images/menu/combos.png"
-          alt="Brownland Coffee Menu"
+          src="/images/menu/new-menu.jpg"
+          alt="Brownland Menu"
           className="w-full h-auto object-cover"
         />
       </div>
