@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "fields": [
+    {
+      "id": "app.blog.slug.page.experiencethebes",
+      "label": "Experience the Best Coffee in Raipur",
+      "page": "/",
+      "type": "text",
+      "default": "Experience the Best Coffee in Raipur"
+    },
+    {
+      "id": "app.blog.slug.page.visitbrownlandco",
+      "label": "Visit Brownland Coffee for premium specialty coffee.",
+      "page": "/",
+      "type": "text",
+      "default": "Visit Brownland Coffee for premium specialty coffee."
+    },
+    {
+      "id": "app.blog.page.comingsoon",
+      "label": "Coming soon...",
+      "page": "/",
+      "type": "text",
+      "default": "Coming soon..."
+    },
+    {
+      "id": "app.blog.page.read",
+      "label": "Read →",
+      "page": "/",
+      "type": "text",
+      "default": "Read →"
+    },
+    {
+      "id": "components.about.content.weinviteaspiring",
+      "label": "We invite aspiring entrepreneurs to join a family of success",
+      "page": "/",
+      "type": "text",
+      "default": "We invite aspiring entrepreneurs to join a family of successful franchisees with unmatched support."
+    },
+    {
+      "id": "components.about.content.exploreourmenu",
+      "label": "EXPLORE OUR MENU",
+      "page": "/",
+      "type": "text",
+      "default": "EXPLORE OUR MENU"
+    },
+    {
+      "id": "components.about.content.becomeapartner",
+      "label": "BECOME A PARTNER",
+      "page": "/",
+      "type": "text",
+      "default": "BECOME A PARTNER"
+    },
+    {
+      "id": "components.best.bestsellers",
+      "label": "Best Sellers",
+      "page": "/",
+      "type": "text",
+      "default": "Best Sellers"
+    },
+    {
+      "id": "components.branches.section.findus",
+      "label": "Find Us",
+      "page": "/",
+      "type": "text",
+      "default": "Find Us"
+    },
+    {
+      "id": "components.branches.section.ourbranches",
+      "label": "Our Branches",
+      "page": "/",
+      "type": "text",
+      "default": "Our Branches"
+    },
+    {
+      "id": "components.branches.section.visitanyofour11l",
+      "label": "Visit any of our 11 locations for the perfect cup of coffee",
+      "page": "/",
+      "type": "text",
+      "default": "Visit any of our 11 locations for the perfect cup of coffee"
+    },
+    {
+      "id": "components.branches.section.900am1000pm",
+      "label": "9:00 AM - 10:00 PM",
+      "page": "/",
+      "type": "text",
+      "default": "9:00 AM - 10:00 PM"
+    },
+    {
+      "id": "components.branches.section.cantvisitus",
+      "label": "Can't visit us?",
+      "page": "/",
+      "type": "text",
+      "default": "Can't visit us?"
+    },
+    {
+      "id": "components.branches.section.orderyourfavorit",
+      "label": "Order your favorite coffee online!",
+      "page": "/",
+      "type": "text",
+      "default": "Order your favorite coffee online!"
+    },
+    {
+      "id": "components.branches.section.orderonzomato",
+      "label": "Order on Zomato",
+      "page": "/",
+      "type": "text",
+      "default": "Order on Zomato"
+    },
+    {
+      "id": "components.branches.section.orderonswiggy",
+      "label": "Order on Swiggy",
+      "page": "/",
+      "type": "text",
+      "default": "Order on Swiggy"
+    },
+    {
+      "id": "components.cont.brownlandcoffeei",
+      "label": "Brownland Coffee is more than a coffee.",
+      "page": "/",
+      "type": "text",
+      "default": "Brownland Coffee is more than a coffee."
+    },
+    {
+      "id": "components.contact.section.getintouch",
+      "label": "Get In Touch",
+      "page": "/",
+      "type": "text",
+      "default": "Get In Touch"
+    },
+    {
+      "id": "components.contact.section.contactus",
+      "label": "Contact Us",
+      "page": "/",
+      "type": "text",
+      "default": "Contact Us"
+    },
+    {
+      "id": "components.contact.section.haveaquestionorw",
+      "label": "Have a question or want to share your experience? We'd love ",
+      "page": "/",
+      "type": "text",
+      "default": "Have a question or want to share your experience? We'd love to hear from you!"
+    },
+    {
+      "id": "components.contact.section.sendusamessage",
+      "label": "Send us a message",
+      "page": "/",
+      "type": "text",
+      "default": "Send us a message"
+    },
+    {
+      "id": "components.footer.thinkcoffeethink",
+      "label": "Think coffee, Think Brownland!.",
+      "page": "/",
+      "type": "text",
+      "default": "Think coffee, Think Brownland!."
+    },
+    {
+      "id": "components.footer.mondaysunday",
+      "label": "Monday - Sunday",
+      "page": "/",
+      "type": "text",
+      "default": "Monday - Sunday"
+    },
+    {
+      "id": "components.footer.900am1130pm",
+      "label": "9:00 AM - 11:30 PM",
+      "page": "/",
+      "type": "text",
+      "default": "9:00 AM - 11:30 PM"
+    },
+    {
+      "id": "components.footer.getintouch",
+      "label": "Get in Touch",
+      "page": "/",
+      "type": "text",
+      "default": "Get in Touch"
+    },
+    {
+      "id": "components.footer.findusongooglema",
+      "label": "Find us on Google Maps",
+      "page": "/",
+      "type": "text",
+      "default": "Find us on Google Maps"
+    },
+    {
+      "id": "components.footer.brownlandcoffeei",
+      "label": "@brownland_coffee_india",
+      "page": "/",
+      "type": "text",
+      "default": "@brownland_coffee_india"
+    },
+    {
+      "id": "components.footer.contactus",
+      "label": "Contact Us",
+      "page": "/",
+      "type": "text",
+      "default": "Contact Us"
+    },
+    {
+      "id": "components.footer.2025brownlandcof",
+      "label": "© 2025 Brownland Coffee. All rights reserved. Made with love",
+      "page": "/",
+      "type": "text",
+      "default": "© 2025 Brownland Coffee. All rights reserved. Made with love."
+    },
+    {
+      "id": "components.franchise.call.popup.readytojoinbrown",
+      "label": "Ready to Join Brownland Coffee?",
+      "page": "/",
+      "type": "text",
+      "default": "Ready to Join Brownland Coffee?"
+    },
+    {
+      "id": "components.franchise.call.popup.speakdirectlywit",
+      "label": "Speak directly with our franchise expansion team to clarify ",
+      "page": "/",
+      "type": "text",
+      "default": "Speak directly with our franchise expansion team to clarify all royalty & investment questions."
+    }
+  ]
+}
